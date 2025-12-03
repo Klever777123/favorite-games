@@ -1,0 +1,52 @@
+h1 {
+color:rgb(0, 66, 247);
+text-align:center;
+font-size: 60px;
+text-transform: uppercase;
+}
+
+body {
+    background-color: rgb(171, 255, 171);
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h2 {
+    color:rgb(90, 187, 0) ;
+    font-size: 70px ;
+} 
+
+img{
+    width: 670px;
+    border-radius: 50px;
+    height: 450px ;
+    object-fit: cover;
+}
+
+.brawl-stars {
+    display: flex;
+}
+
+.brawl {
+    margin-left: 30px;
+}
+
+h3 {
+    color:rgb(32, 16, 255);
+    text-transform: uppercase;
+}
+
+.img {
+    width: 600px;
+    height: 400px;
+}
+
+.Roblox {
+    display: flex;
+}
+
+.craft {
+    display: flex;
+}
+   
